@@ -36,7 +36,7 @@
 		"url": "https://github.com/sponsors/kaleidawave"
 	},
 	"devDependencies": {
-		"unbuild": "^1.1.2"
+		"unbuild": "^3.6.1"
 	},
 	"scripts": {
 		"build": "unbuild",

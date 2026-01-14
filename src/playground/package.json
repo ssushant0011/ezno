@@ -14,7 +14,7 @@
     "marked": "^10.0.0",
     "shiki": "^0.14.7",
     "typescript": "5.3",
-    "vite": "^5.2.12"
+    "vite": "^7.3.1"
   },
   "dependencies": {
     "@codemirror/commands": "^6.3.3",
